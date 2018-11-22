@@ -27,8 +27,7 @@ HeyTaco - is a special chat-bot for Slack, with a main mission to spread appreci
 
 If you receive few tacos - you know that you have completed some important task and these tacos are the appreciation (reward) from your teammates.
 
-**Read more here**: https://parseclabs.org/blog/Our-Taconomy-Model/
+**Read more here**: https://www.heytaco.chat/how
 
 ### Conclude
 https://www.concludebot.com
-
