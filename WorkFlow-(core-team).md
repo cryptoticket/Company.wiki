@@ -1,7 +1,8 @@
 ## Gitflow - how to branch
-1. Always create one branch per feature (or epic), e.g.: "feature/ct-165"
-2. Then create new Pull Request and add a reviewer
-3. (if needed) Push new commits to the "feature/ct-165" branch in order to update code in the PullRequest
+1. Use **master** branch for production code and **develop** branch for staging (testing)
+1. Always create one branch per feature (or epic), e.g.: from "develop" -> "feature/ct-165"
+1. Then create new Pull Request and add a reviewer
+1. (if needed) Push new commits to the "feature/ct-165" branch in order to update code in the PullRequest
 
 ## Jira - Workflow
 
@@ -24,3 +25,8 @@ Parameters:
 1. 4sp/task max
 1. 9sp/week/person max
 1. 18sp/sprint/person max
+
+## Kanban
+1. Move task from **TODO** to **InProgress** if it is currently in progress
+1. After task is completed -> move it to **In testing** AND DO NOT CHANGE assignee!
+1. Project manager/CTO checks it then and moves task from **In testing** to **Done**
