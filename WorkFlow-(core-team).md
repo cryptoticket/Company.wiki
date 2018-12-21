@@ -1,12 +1,26 @@
-## Recommendation
-1. one sprint = 2 weeks
-1. 1sp (story point) = 4 hours
-1. 4sp/task max
-1. 9sp/week/person max
-1. 18sp/sprint/person max
-
 ## Gitflow - how to branch
 1. Always create one branch per feature (or epic), e.g.: "feature/ct-165"
 2. Then create new Pull Request and add a reviewer
 3. (if needed) Push new commits to the "feature/ct-165" branch in order to update code in the PullRequest
 
+## Jira - Workflow
+
+## Tasks
+1. Put all new tasks in the **backlog** first (top - highest priority)
+1. Estimate each task in the **backlog**
+1. It is better to have each task attached to the particular Epic
+1. Before sprint is started, move tasks from the top of the **backlog** to the **sprint**. Never move task from the **backlog** to the **sprint** if it is still not estimated.
+1. If **sprint** has ended, but task is still not completed -> move it back to the **backlog**, update the description *and REestimate*!
+
+## Bugs
+1. All bugs must be at the top of the **backlog** or **sprint** (highest priority)
+1. Bugs don't need to be estimated
+
+## Sprint and estimates
+
+Parameters:
+1. one sprint = 2 weeks
+1. 1sp (story point) = 4 hours
+1. 4sp/task max
+1. 9sp/week/person max
+1. 18sp/sprint/person max
