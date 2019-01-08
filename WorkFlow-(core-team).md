@@ -17,13 +17,13 @@
 1. All bugs must be at the top of the **backlog** or **sprint** (highest priority)
 1. Bugs don't need to be estimated
 
-## Sprint and estimates
-
-Parameters:
+## Sprint parameters:
 1. one sprint = 2 weeks
 1. 1 day is for the planning (when sprint has started)
 1. 1 day is for the review (when sprint has ended)
 
+## How we estimate tasks
+Please see "How we estimate tasks" Wiki page for details.
 
 ## Kanban
 1. Move task from **TODO** to **InProgress** if it is currently in progress
