@@ -21,10 +21,9 @@
 
 Parameters:
 1. one sprint = 2 weeks
-1. 1sp (story point) = 4 hours
-1. 4sp/task max
-1. 9sp/week/person max
-1. 18sp/sprint/person max
+1. 1 day is for the planning (when sprint has started)
+1. 1 day is for the review (when sprint has ended)
+
 
 ## Kanban
 1. Move task from **TODO** to **InProgress** if it is currently in progress
