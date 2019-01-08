@@ -6,7 +6,7 @@
 Простая и очевидная задача, решаемая без привлечения коллег, пример: изменить цвет кнопки, минимальный юнит сложности, не требует никаких мыслительных усилий, всё сразу понятно, сел и сделал
 
 Examples:
-CT-183 "Add conventional commits"
+1. CT-183 "Add conventional commits"
 
 
 ## 2 sp
@@ -18,8 +18,8 @@ CT-183 "Add conventional commits"
 Стоит ожидать несколько таких задач (1, 2, 3 sp) за 1 рабочий день
 
 Examples:
-CT-4 "Tickets Systems Auth"
-CT-68 "Return operation type on callback to ticketing systems"
+1. CT-4 "Tickets Systems Auth".
+1. CT-68 "Return operation type on callback to ticketing systems"
 
 
 ## 5 sp
@@ -27,24 +27,27 @@ CT-68 "Return operation type on callback to ticketing systems"
 
 Обычно решается не более чем за день.
 
-CT-38 "Generate wallets for new Organizators"
+Examples:
+1. CT-38 "Generate wallets for new Organizators"
 
 ## 8 sp
 Приличная задача пример новый API endpoint (валидация, миграции, тесты, документация, мб рефакторинг). Есть понимание как решать задачу, но могут возникнуть непредвиденные затруднения.
 
 От 1 до 3 дней.
 
-CT-5 "Events CRUD"
-CT-40 "Implement Tickets API for Customers"
-CT-47 "Choose, setup and connect an SMS service"
-CT-109 "Log real IP addresses for services behind CF"
+Examples:
+1. CT-5 "Events CRUD".
+1. CT-40 "Implement Tickets API for Customers".
+1. CT-47 "Choose, setup and connect an SMS service".
+1. CT-109 "Log real IP addresses for services behind CF".
 
 ## 13 sp
 Большая задача, например внедрение новой платежной системы. Нет полного понимания как решать, требует предварительного изучения предметной области и плотного взаимодействия с коллегами.
 
 От несколько дней, 1,5-2 на двухнедельный спринт
 
-CT-46 "Setup production Kryptonite server"
+Examples:
+1. CT-46 "Setup production Kryptonite server"
 
 ## 21 sp
 Большая задача, скорее всего не произведена декомпозиция (может быть и невозможно декомпозировать) требующая как и изучения так и глубокой работы в разных компонентах проекта
