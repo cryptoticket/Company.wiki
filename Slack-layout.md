@@ -17,7 +17,7 @@
 1. Use threads. Answer each msg in a thread;
 1. Escalate by calling 
 **conclude's** bot ```/raise "New feature 123 - SSI article discussion"``` in order to start new channel. Then use ```/conclude "Finished with SSI article. I will edit and fix it later"``` in order to close and archive it;
-1. Give tacos.
+1. ~Give tacos.~
 
 ## Bots 
 
