@@ -12,10 +12,11 @@
 1. It is better to have each task attached to the particular Epic
 1. Before sprint is started, move tasks from the top of the **backlog** to the **sprint**. Never move task from the **backlog** to the **sprint** if it is still not estimated.
 1. If **sprint** has ended, but task is still not completed -> move it back to the **backlog**, update the description *and REestimate*!
+1. If new task is added DURING sprint -> estimation is done **by assignee only** (not by the whole team).
 
 ## Bugs
-1. All bugs must be at the top of the **backlog** or **sprint** (highest priority)
-1. Bugs don't need to be estimated
+1. ~All bugs must be at the top of the **backlog** or **sprint** (highest priority)~
+1. Bugs CAN be estimated
 
 ## Sprint parameters:
 1. one sprint = 2 weeks
